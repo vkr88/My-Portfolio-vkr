@@ -1,0 +1,46 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.slide-left {
+  animation: slideFromLeft 1s ease forwards;
+}
+.slide-right {
+  animation: slideFromRight 1s ease forwards;
+}
+
+@keyframes slideFromLeft {
+  from {
+    transform: translateX(-150px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideFromRight {
+  from {
+    transform: translateX(150px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+
+.icon {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  padding: 6px;
+  border-radius: 50%;
+}
+.icon:hover {
+  transform: scale(1.2);
+  color: #3b82f6;
+  border-color: #3b82f6;
+}
