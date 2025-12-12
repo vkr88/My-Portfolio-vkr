@@ -53,7 +53,7 @@ const Home = () => {
     <div className="w-full md:w-1/2 flex justify-center mb-8 md:mb-0">
       <div className="relative group">
         <img src={myphoto}  alt="profile" 
-          className='rounded-full mt-10 md:h-140 md:w-130 slide-right shadow-lg shadow-cyan-500/50 border-4 border-cyan-400 group-hover:scale-105 transition-all duration-300'
+          className='rounded-full mt-10 md:h-110 md:w-110 slide-right shadow-lg shadow-cyan-500/50 border-4 border-cyan-400 group-hover:scale-105 transition-all duration-300'
           data-anim="right"/>
         <div className="absolute inset-0 rounded-full bg-cyan-400/20 blur-2xl opacity-0 group-hover:opacity-100 transition duration-500"></div>
       </div>
