@@ -52,7 +52,7 @@ const About = () => {
               </li> */}
             </ul>
           </div>
-          <a href="/myResume.pdf" download="Vikash_Resume.pdf"
+          <a href="/myResume1.pdf" download="Vikash_Resume.pdf"
             className="inline-block mt-6 bg-blue-500 text-white py-3 px-6 rounded-full hover:bg-blue-600 transition-colors" >
             Download My Resume
           </a>
